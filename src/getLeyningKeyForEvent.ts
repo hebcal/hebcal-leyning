@@ -23,6 +23,8 @@ export const HOLIDAY_IGNORE_FLAGS: FlagName[] = [
   'MISHNA_YOMI',
   'MODERN_HOLIDAY',
   'YERUSHALMI_YOMI',
+  'NACH_YOMI',
+  'DAILY_LEARNING',
 ];
 
 /**

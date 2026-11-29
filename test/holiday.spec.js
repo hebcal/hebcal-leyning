@@ -878,3 +878,14 @@ test('ecclesiastes-reading-israel-vs-diaspora', () => {
   expect(simchatTorahDiaspora?.summary).not.toContain('Ecclesiastes');
 });
 
+
+test('daily learning has no holiday reading', () => {
+  // Rosh Chodesh Iyyar and Shabbat Rosh Chodesh Kislev 5787
+  for (const hd of [new HDate(1, months.IYYAR, 5786), new HDate(30, months.CHESHVAN, 5787)]) {
+    for (const mask of [flags.DAILY_LEARNING, flags.NACH_YOMI]) {
+      const ev = new Event(hd, 'Psalms 1-9', mask);
+      expect(getLeyningForHoliday(ev)).toBeUndefined();
+      expect(getLeyningKeyForEvent(ev)).toBeUndefined();
+    }
+  }
+});
