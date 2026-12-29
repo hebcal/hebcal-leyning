@@ -1,6 +1,6 @@
 {
   "name": "@hebcal/leyning",
-  "version": "10.1.2",
+  "version": "10.2.0",
   "author": "Michael J. Radwin (https://github.com/mjradwin)",
   "keywords": [
     "hebcal",
@@ -39,8 +39,8 @@
     "node": ">=18"
   },
   "dependencies": {
-    "@hebcal/core": "^6.17.0",
-    "@hebcal/hdate": "^0.23.1"
+    "@hebcal/core": "^7.0.0",
+    "@hebcal/hdate": "^0.24.0"
   },
   "scripts": {
     "po2json": "node ./po2json.js po/he.po po/he-x-NoNikud.po po/ashkenazi.po",
@@ -60,12 +60,12 @@
   },
   "license": "BSD-2-Clause",
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
-    "gettext-parser": "^10.0.0",
-    "oxlint": "^1.95.0",
-    "prettier": "^3.10.1",
-    "typescript": "^7.0.2",
+    "gettext-parser": "^10.0.4",
+    "oxlint": "^1.100.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }
