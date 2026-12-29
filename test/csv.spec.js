@@ -1,14 +1,13 @@
 import {expect, test} from 'vitest';
 import {Writable} from 'node:stream';
 import {
-  HDate,
   HebrewCalendar,
   HolidayEvent,
   ParshaEvent,
   RoshChodeshEvent,
   flags,
-  months,
 } from '@hebcal/core';
+import {HDate, months} from '@hebcal/hdate';
 import {writeFullKriyahEvent, writeFullKriyahCsv, getParshaDates} from '../src/csv';
 
 class StringWritable extends Writable {

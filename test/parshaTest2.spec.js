@@ -1,5 +1,6 @@
 import {expect, test} from 'vitest';
-import {HDate, ParshaEvent} from '@hebcal/core';
+import {ParshaEvent} from '@hebcal/core';
+import {HDate} from '@hebcal/hdate';
 import {getLeyningForParshaHaShavua} from '../src/leyning';
 
 test('Shabbat Zachor', () => {

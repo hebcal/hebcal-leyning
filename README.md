@@ -16,7 +16,8 @@ $ npm install @hebcal/leyning
 
 ## Synopsis
 ```javascript
-import {HebrewCalendar, HDate, Event} from '@hebcal/core';
+import {HebrewCalendar, Event} from '@hebcal/core';
+import {HDate} from '@hebcal/hdate';
 import {getLeyningForParshaHaShavua, formatAliyahWithBook} from '@hebcal/leyning';
 
 const events = HebrewCalendar.calendar({sedrot: true, noHolidays: true});

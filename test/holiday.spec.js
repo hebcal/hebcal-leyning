@@ -1,5 +1,6 @@
 import {expect, test} from 'vitest';
-import {Event, HDate, HebrewCalendar, HolidayEvent, flags, months} from '@hebcal/core';
+import {Event, HebrewCalendar, HolidayEvent, flags} from '@hebcal/core';
+import {HDate, months} from '@hebcal/hdate';
 import {getLeyningForHoliday, getLeyningForHolidayKey} from '../src/getLeyningForHoliday';
 import {getLeyningKeyForEvent} from '../src/getLeyningKeyForEvent';
 import {formatAliyahWithBook} from '../src/common';

@@ -1,5 +1,6 @@
 import {expect, test} from 'vitest';
-import {HDate, HebrewCalendar, ParshaEvent} from '@hebcal/core';
+import {HebrewCalendar, ParshaEvent} from '@hebcal/core';
+import {HDate} from '@hebcal/hdate';
 import {getLeyningForParshaHaShavua} from '../src/leyning';
 
 // haftTheme: Haftarot of Admonition (תְּלָתָא דְּפוּרְעָנוּתָא, before Tish'a

@@ -1,5 +1,5 @@
 import {expect, test} from 'vitest';
-import {Locale} from '@hebcal/core';
+import {Locale} from '@hebcal/hdate';
 import '../src/locale';
 
 test('locale', () => {

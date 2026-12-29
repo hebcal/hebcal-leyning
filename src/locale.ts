@@ -1,4 +1,5 @@
-import {Locale} from '@hebcal/core/dist/esm/locale';
+import '@hebcal/core/dist/esm/locale'; // registers core translations first
+import {Locale} from '@hebcal/hdate';
 import poHe from './he.po.js';
 import poAshkenazi from './ashkenazi.po.js';
 import noNikudOverride from './he-x-NoNikud.po.js';
@@ -12,4 +13,4 @@ const poHeNoNikud = Locale.copyLocaleNoNikud(poHe);
 Locale.addTranslations('he-x-NoNikud', poHeNoNikud);
 Locale.addTranslations('he-x-NoNikud', noNikudOverride);
 
-export {Locale} from '@hebcal/core/dist/esm/locale';
+export {Locale} from '@hebcal/hdate';
